@@ -1,0 +1,332 @@
+{
+  "schema": 1,
+  "textures": [
+    {
+      "id": "1002_champion_cap",
+      "name": "Champion Cap",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Champion Cap).",
+      "source": "official",
+      "sha256": "7c516cd1794cdac14cd15b735d339753d07857477fc54745d7892bd58803ace7",
+      "path": "accessories/1002_champion_cap",
+      "files": [
+        "cap.glb",
+        "preview.png",
+        "skin.json"
+      ]
+    },
+    {
+      "id": "1003_flame_tail",
+      "name": "Flame Tail",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Flame Tail).",
+      "source": "official",
+      "sha256": "3c117eefc9d0627f25e5e8794ebb448faddb264183c432849e5c849d065444c4",
+      "path": "accessories/1003_flame_tail",
+      "files": [
+        "preview.png",
+        "skin.json",
+        "tail.glb"
+      ]
+    },
+    {
+      "id": "1006_galaxy",
+      "name": "Galaxy",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Galaxy).",
+      "source": "official",
+      "sha256": "9f16635a41c8dbe3b5b8591b2ecf1d1f640747fefb0c28a70dadfa262626d92e",
+      "path": "balls/1006_galaxy",
+      "files": [
+        "ball_tex.png",
+        "preview.png",
+        "skin.json"
+      ]
+    },
+    {
+      "id": "1010_fire_lava",
+      "name": "Fire & Lava",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Fire & Lava).",
+      "source": "official",
+      "sha256": "48aff916646e9a02f58348687d3e0d8c68abef372b8d393042453787ead08270",
+      "path": "balls/1010_fire_lava",
+      "files": [
+        "ball_tex.png",
+        "preview.png",
+        "skin.json"
+      ]
+    },
+    {
+      "id": "1011_beach",
+      "name": "Beach Ball",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Beach Ball).",
+      "source": "official",
+      "sha256": "252cc8df0604d9afcd9315af81d3c89b7453b58aca74e55ce47c085c44fdaa18",
+      "path": "balls/1011_beach",
+      "files": [
+        "ball_tex.png",
+        "preview.png",
+        "skin.json"
+      ]
+    },
+    {
+      "id": "1012_tricolor",
+      "name": "Classic Tri-Colour",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Classic Tri-Colour).",
+      "source": "official",
+      "sha256": "b8059636b95b9401600caa577425e77d3197e0c1f2e6a7f51c1b566ec1cf543a",
+      "path": "balls/1012_tricolor",
+      "files": [
+        "ball_tex.png",
+        "preview.png",
+        "skin.json"
+      ]
+    },
+    {
+      "id": "1013_neon_synthwave",
+      "name": "Neon Synthwave",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Neon Synthwave).",
+      "source": "official",
+      "sha256": "d3dbb3134c7f2973b5017fc1f59f567b8c7c4eea189b75386a631bf968bf21ef",
+      "path": "balls/1013_neon_synthwave",
+      "files": [
+        "ball_tex.png",
+        "preview.png",
+        "skin.json"
+      ]
+    },
+    {
+      "id": "1014_watermelon",
+      "name": "Watermelon",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Watermelon).",
+      "source": "official",
+      "sha256": "e0bcb526ada38b2882f99ed40d7940358dbb4177c4dbf01b56dcec3eb7d83efc",
+      "path": "balls/1014_watermelon",
+      "files": [
+        "ball_tex.png",
+        "preview.png",
+        "skin.json"
+      ]
+    },
+    {
+      "id": "1015_retro_leather",
+      "name": "Retro Leather",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Retro Leather).",
+      "source": "official",
+      "sha256": "ef82efda5fbffc9a30eb9fe3e7f631eb564279936c092fcc0cfa8f16e165e154",
+      "path": "balls/1015_retro_leather",
+      "files": [
+        "ball_tex.png",
+        "preview.png",
+        "skin.json"
+      ]
+    },
+    {
+      "id": "1020_sunset_pier",
+      "name": "Sunset Pier",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Sunset Pier).",
+      "source": "official",
+      "sha256": "8d40760954b025a8711e3423cdd35c37645cfe065f1640ac55dc910a220c938d",
+      "path": "courts/1020_sunset_pier",
+      "files": [
+        "court_floor.png",
+        "env.glb",
+        "env_lod1.glb",
+        "grass.png",
+        "preview.png",
+        "preview_200x86.png",
+        "skin.json",
+        "sky.png"
+      ]
+    },
+    {
+      "id": "1021_inside_a_monster",
+      "name": "Inside a Monster",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Inside a Monster).",
+      "source": "official",
+      "sha256": "28f0392b5e6593dc267cba47860a0e0fd4d0fbcd48ffd20cacb3f456276e0669",
+      "path": "courts/1021_inside_a_monster",
+      "files": [
+        "court_floor.png",
+        "env.glb",
+        "env_lod1.glb",
+        "grass.png",
+        "preview.png",
+        "preview_200x86.png",
+        "skin.json",
+        "sky.png"
+      ]
+    },
+    {
+      "id": "1022_orbit_deck",
+      "name": "Orbit Deck",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Orbit Deck).",
+      "source": "official",
+      "sha256": "fd430511c1ded1c07218e6597d98d8174a5f31a48bf579bf8ac5be5239d755f6",
+      "path": "courts/1022_orbit_deck",
+      "files": [
+        "court_floor.png",
+        "env.glb",
+        "env_lod1.glb",
+        "grass.png",
+        "preview.png",
+        "preview_200x86.png",
+        "skin.json",
+        "sky.png"
+      ]
+    },
+    {
+      "id": "1023_snow_court",
+      "name": "Snow Court",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Snow Court).",
+      "source": "official",
+      "sha256": "cdcdb06b5bd6154f5bf7f50bece0c5cd33da34864ff3e4a91833d0df07dbdce6",
+      "path": "courts/1023_snow_court",
+      "files": [
+        "court_floor.png",
+        "env.glb",
+        "env_lod1.glb",
+        "grass.png",
+        "preview.png",
+        "preview_200x86.png",
+        "skin.json",
+        "sky.png"
+      ]
+    },
+    {
+      "id": "1025_community_dojo",
+      "name": "Community Dojo",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Community Dojo).",
+      "source": "official",
+      "sha256": "2f1f3561344dc67527b9eda0a2b0891c2cc7303b07d8998e4264cea272a775ea",
+      "path": "courts/1025_community_dojo",
+      "files": [
+        "court_floor.png",
+        "env.glb",
+        "env_lod1.glb",
+        "grass.png",
+        "preview.png",
+        "preview_200x86.png",
+        "skin.json",
+        "sky.png"
+      ]
+    },
+    {
+      "id": "1026_quantum_realm",
+      "name": "Quantum Realm",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Quantum Realm).",
+      "source": "official",
+      "sha256": "ede049b6e6cda86f6750433257b62eb79ce705f76cfb2c42349c8f182072d7f7",
+      "path": "courts/1026_quantum_realm",
+      "files": [
+        "court_floor.png",
+        "env.glb",
+        "env_lod1.glb",
+        "grass.png",
+        "preview.png",
+        "preview_200x86.png",
+        "skin.json",
+        "sky.png"
+      ]
+    },
+    {
+      "id": "1027_midnight_neon_gym",
+      "name": "Midnight Neon Gym",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Midnight Neon Gym).",
+      "source": "official",
+      "sha256": "95b688b67d74194cb720595da7aec79fb62c8b608f2d8d63eee10ad349905b55",
+      "path": "courts/1027_midnight_neon_gym",
+      "files": [
+        "court_floor.png",
+        "env.glb",
+        "env_lod1.glb",
+        "grass.png",
+        "preview.png",
+        "preview_200x86.png",
+        "skin.json",
+        "sky.png"
+      ]
+    },
+    {
+      "id": "1028_ocean_floor",
+      "name": "Ocean Floor",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Ocean Floor).",
+      "source": "official",
+      "sha256": "bd3992dcfa0bce340c8dc0e7a5059ca48cb6cdfdcf06cb521fb9aef9bfc94cea",
+      "path": "courts/1028_ocean_floor",
+      "files": [
+        "court_floor.png",
+        "env.glb",
+        "env_lod1.glb",
+        "grass.png",
+        "preview.png",
+        "preview_200x86.png",
+        "skin.json",
+        "sky.png"
+      ]
+    },
+    {
+      "id": "BEA0_plump_bean",
+      "name": "Plump Bean",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Plump Bean).",
+      "source": "official",
+      "sha256": "cee9f631866452a47736dc823a8d9a3fc04ef5dd355106dc448683cf53082198",
+      "path": "models/BEA0_plump_bean",
+      "files": [
+        "aero_bean.glb",
+        "preview.png",
+        "skin.json"
+      ]
+    },
+    {
+      "id": "1001_crimson_candy",
+      "name": "Crimson Candy Outfit",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Official Just Volleyball texture pack (Crimson Candy Outfit).",
+      "source": "official",
+      "sha256": "12077745facbb642c6382240b00bae43d81a82f830aec700833509877d790f41",
+      "path": "outfits/1001_crimson_candy",
+      "files": [
+        "jersey.png",
+        "preview.png",
+        "shoes.png",
+        "shorts.png",
+        "skin.json"
+      ]
+    }
+  ]
+}
